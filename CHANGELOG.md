@@ -3,7 +3,7 @@
 All notable changes are documented here. This project follows semantic
 versioning.
 
-## Unreleased
+## v0.5.0 — 2026-11-30
 
 - **Fixed:** PEM and PuTTY keys printed behind a literal per-line log
   prefix were not detected at all: docker compose's service column
